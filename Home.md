@@ -11,5 +11,6 @@ Welcome to the guidelines wiki!
     - Branch Naming
     - Commit message formats
 - Team formation
+- Suggested tools and dev environment setup
 
 
