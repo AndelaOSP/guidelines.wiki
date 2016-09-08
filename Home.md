@@ -5,7 +5,7 @@ Welcome to the guidelines wiki!
 - Introduction Guides:
     - [Intro to Git and Github](https://github.com/LetsOpen/guidelines/wiki/1.0-Introduction-Guides)
     - Intro to Project management for OS projects
-- Project management tips and guidelines
+- [Project management tips and guidelines](https://github.com/LetsOpen/guidelines/wiki/2.0-Project-Management)
 - Git work-flow
 - Git Conventions
     - Branch Naming
