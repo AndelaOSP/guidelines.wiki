@@ -12,6 +12,7 @@ Welcome to the guidelines wiki!
     - Branch Naming
     - Commit message formats
 - Team formation
+- [How to propose a project](https://github.com/LetsOpen/project-proposals)
 - Suggested tools and dev environment setup
 
 
