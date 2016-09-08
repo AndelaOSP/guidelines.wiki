@@ -10,6 +10,6 @@ Welcome to the guidelines wiki!
 - Git Conventions
     - Branch Naming
     - Commit message formats
-
+- Team formation
 
 
