@@ -8,7 +8,7 @@ The *Andelan Way of Open Source* exists to help any motivated individuals build 
 ____
 ### Andela Community-Sourced Projects
 
-ACSPs are projects that allow community members to create and contribute to open source projects that are facilitated by Andela, and follow the Andela Way. This guide will provide examples, templates, and instructions on all of the processes involved in successful project creation so that any community member can start their own team. Once a team has followed our team lead guideline, Andela will assign a Mentor to that project to meet regularly with the team lead and help them overcome any obstacles, as well as celebrate any victories.
+ACSPs are projects that allow community members to create and contribute to open source projects that are facilitated by Andela, and follow the Andela Way. ACSPs may be standalone projects, or dedicated contributions to existing projects. This guide will provide examples, templates, and instructions on all of the processes involved in successful project creation so that any community member can start their own team. Once a team has followed our team lead guideline, Andela will assign a Mentor to that project to meet regularly with the team lead and help them overcome any obstacles, as well as celebrate any victories.
 ____
 ### Guidelines
 
