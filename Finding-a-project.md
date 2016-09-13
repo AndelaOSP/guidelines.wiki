@@ -1,5 +1,3 @@
-# Finding a Project
-
 >  *“Every good work of software starts by scratching a developer’s personal itch.”* - Eric S. Raymond
 
 There are millions of projects out there. The tough thing is searching through them to find ones that are active, interesting, and welcoming.
