@@ -34,7 +34,6 @@ While not all open source projects have project managers, we've found that perfo
 
 #### Joining an ACSP
 ACSPs were designed with contributors in mind. No matter your skills or experience, there is a team that would *love* to have you join.
-- [[Recognizing your own value]] 
 - [[Joining a team|]]
 - [[Ways of contributing]]
 
