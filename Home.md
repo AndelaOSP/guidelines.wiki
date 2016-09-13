@@ -17,8 +17,8 @@ While not all open source projects have project managers, we've found that perfo
 - Definition
     - [[Finding a project|]]
     - [[Creating a project|]]
-    - [[Proposing a project|https://github.com/LetsOpen/project-proposals]]
     - [[Attracting a team|]]
+    - [[Proposing a project|https://github.com/LetsOpen/project-proposals]]
 - Planning
     - [[Setting expectations|]]
     - [[Setting and aligning goals|]]
