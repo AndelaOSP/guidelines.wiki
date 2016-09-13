@@ -1,3 +1,5 @@
+> *"Explicitly thank users for any contribution; for every one that helps out, there were 100 that were deterred for some reason."* - Markus Krotzsch
+
 You really want to ask yourself, why would other people want to join you on this endeavor? So spend some time thinking about the mission of your project. Not only what problem do you currently want to solve, but what is the greater purpose that the project is serving? Craft a one sentence mission statement to rally people to your cause.
 
 Now think about the opportunities and skills that contributors can hope to obtain. Maybe they will gain skills in an exciting framework/technology, or they'll have a chance to give back to an underserved group, or they'll be leading technical decisions about something that will be used by millions of developers in the future. Ask yourself why *you* care about this project, and see if those reasons don't apply to others as well. When the goals of your project align with the the goals of potential contributors, you will have found a motivated team. 
