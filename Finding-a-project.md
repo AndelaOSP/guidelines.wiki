@@ -9,6 +9,7 @@ Compile a small list and then search Github for their repo's. If the project has
 Once you've found a project, check out [[Ways of contributing]] to learn how you can add value to the project.
 
 #### Additional Links for Finding Interesting Projects
+- [List of proposed ACSPs](https://github.com/LetsOpen/project-proposals/issues)
 - [[List of projects that welcome newcomers|http://up-for-grabs.net/#/]]	
 - [[More welcoming projects | https://github.com/MunGell/awesome-for-beginners]]
 - [[Github Issues marked for first-timers|https://github.com/search?utf8=%E2%9C%93&q=label%3Afirst-timers-only+is%3Aopen&type=Issues&ref=searchresults]]
