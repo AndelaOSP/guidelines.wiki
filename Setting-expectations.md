@@ -1,5 +1,5 @@
 Since team members can only meet (and surpass!) expectations that they fully understand, as a team lead, you should make expectations clear by explicitly stating:
-- short and long-term goals (short term goals in weekly increments help people make progress, long-term ones help people gain meaning from their work)
+- [[short and long-term goals | Setting and aligning goals]](short term goals in weekly increments help people make progress, long-term ones help people gain meaning from their work)
 - daily/weekly commitment expectations (we recommend having at least one multi-hour chunk where people can work together every week)
 - meeting times (daily stand-ups of even 10 mins are incredibly valuable for driving engagement)
 - communication channels ([[Create a Slack team!|https://slack.com/create]])
