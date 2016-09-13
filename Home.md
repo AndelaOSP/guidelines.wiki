@@ -1,18 +1,50 @@
-Welcome to the guidelines wiki!
+> *"Far and away the best prize that life has to offer is the chance to work hard at work worth doing."*
+&nbsp;&nbsp;&nbsp;&nbsp;- Theodore Roosevelt
 
-## Rough draft
+### What Is This?
 
-- Introduction Guides:
-    - Vision, mission and goals of the initiative
-    - [Intro to Git and Github](https://github.com/LetsOpen/guidelines/wiki/1.0-Introduction-Guides)
-    - Intro to Project management for OS projects
+The *Andela Way of Open Source* is how we create and contribute to world-class open source projects. It is the standard we hold ourselves to as world-class developers, project managers, community members, and leaders. We are compiling and releasing this guide so that anyone with the proper motivation can benefit from and improve on our collective wisdom.
+
+The *Andelan Way of Open Source* exists to help any motivated individuals build valuable open source projects using the knowledge and experience that Andela has to offer.
+____
+### Andela Community-Sourced Projects
+
+ACSPs are projects that allow community members to create and contribute to open source projects that are facilitated by Andela, and follow the Andela Way. This guide will provide examples, templates, and instructions on all of the processes involved in successful project creation so that any community member can start their own team. Once a team has followed our team lead guideline, Andela will assign a Mentor to that project to meet regularly with the team lead and help them overcome any obstacles, as well as celebrate any victories.
+____
+### Guidelines
+
+#### Leading an ACSP
+While not all open source projects have project managers, we've found that performing at the duties of a PM dramatically increases your chances of success. At Andela, those responsibilities are performed initially by the team lead, and later spread among the other team members.
+- Definition
+    - [[Finding a project|]]
+    - [[Creating a project|]]
+    - [[Proposing a project|https://github.com/LetsOpen/project-proposals]]
+    - [[Attracting a team|]]
+- Planning
+    - [[Setting expectations|]]
+    - [[Setting and aligning goals|]]
+- Organizing
+    - [[Workflows|]]
+    - [[Tools|]]
+    - [[Logistics|]]
+- Driving Engagement
+    - [[Sharing team ownership|]]
+    - [[Motivating team members|]]
+- Community Management
+    - [[Promoting your project|]]
+    - [[Soliciting feedback and contributions|]]
+
+#### Joining an ACSP
+ACSPs were designed with contributors in mind. No matter your skills or experience, there is a team that would *love* to have you join.
+- [[Recognizing your own value]] 
+- [[Joining a team|]]
+- [[Ways of contributing]]
+
+#### General development and project management
+- [Intro to Git and Github](https://github.com/LetsOpen/guidelines/wiki/1.0-Introduction-Guides)
 - [Project management tips and guidelines](https://github.com/LetsOpen/guidelines/wiki/2.0-Project-Management)
-- Git work-flow
-- Git Conventions
-    - Branch Naming
-    - Commit message formats
-- Team formation
-- [How to propose a project](https://github.com/LetsOpen/project-proposals)
-- Suggested tools and dev environment setup
-
-
+- [[Git work-flow|]]
+- [[Git Conventions|]]
+    - [[Branch Naming|]]
+    - [[Commit message formats|]]
+- [[Suggested tools and dev environment setup]]
