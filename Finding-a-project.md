@@ -9,9 +9,9 @@ Compile a small list and then search Github for their repo's. If the project has
 Once you've found a project, check out [[Ways of contributing]] to learn how you can add value to the project.
 
 #### Additional Links for Finding Interesting Projects
-[[List of projects that welcome newcomers|http://up-for-grabs.net/#/]]	
-[[More welcoming projects | https://github.com/MunGell/awesome-for-beginners]]
-[[Github Issues marked for first-timers|https://github.com/search?utf8=%E2%9C%93&q=label%3Afirst-timers-only+is%3Aopen&type=Issues&ref=searchresults]]
-[[Mozilla Projects looking for contributors|http://whatcanidoformozilla.org/#!/progornoprog/support]]
-[[GitHub Explore: Popular and trending projects | https://github.com/explore]]
-[[GitHub Showcases: A way to discover repositories related to a technology or idea| https://github.com/showcases]]
+- [[List of projects that welcome newcomers|http://up-for-grabs.net/#/]]	
+- [[More welcoming projects | https://github.com/MunGell/awesome-for-beginners]]
+- [[Github Issues marked for first-timers|https://github.com/search?utf8=%E2%9C%93&q=label%3Afirst-timers-only+is%3Aopen&type=Issues&ref=searchresults]]
+- [[Mozilla Projects looking for contributors|http://whatcanidoformozilla.org/#!/progornoprog/support]]
+- [[GitHub Explore: Popular and trending projects | https://github.com/explore]]
+- [[GitHub Showcases: A way to discover repositories related to a technology or idea| https://github.com/showcases]]
