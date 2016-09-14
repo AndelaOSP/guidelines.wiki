@@ -1,0 +1,1 @@
+Check out the proposals listed in https://github.com/LetsOpen/project-proposals/issues/1 and indicate your interest on the project of your choice.
