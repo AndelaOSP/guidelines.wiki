@@ -16,3 +16,4 @@ Once you've found a project, check out [[Ways of contributing]] to learn how you
 - [[Mozilla Projects looking for contributors|http://whatcanidoformozilla.org/#!/progornoprog/support]]
 - [[GitHub Explore: Popular and trending projects | https://github.com/explore]]
 - [[GitHub Showcases: A way to discover repositories related to a technology or idea| https://github.com/showcases]]
+- [[Your First PR Twitter Account| https://twitter.com/yourfirstpr]]
