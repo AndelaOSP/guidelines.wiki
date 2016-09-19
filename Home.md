@@ -18,7 +18,6 @@ ACSPs are projects that allow community members to create and contribute to open
 #### Leading an ACSP
 While not all open source projects have project managers, we've found that performing at the duties of a PM dramatically increases your chances of success. At Andela, those responsibilities are performed initially by the team lead, and later spread among the other team members.
 - Definition
-    - [[Finding a project|]]
     - [[Creating a project|]]
     - [[Attracting a team|]]
     - [[Proposing a project|https://github.com/LetsOpen/project-proposals]]
@@ -38,7 +37,11 @@ While not all open source projects have project managers, we've found that perfo
 #### Joining an ACSP
 ACSPs were designed with contributors in mind. No matter your skills or experience, there is a team that would *love* to have you join.
 - [[Joining a team|]]
+
+#### Contributing to Open Source Projects
+If you're excited about open source, but you don't think ACSPs are for you. Here are some general tips for contributing to existing open source projects.
 - [[Ways of contributing]]
+- [[Finding a project to contribute to|Finding-a-project]]
 
 #### General development and project management
 - [Intro to Git and Github](https://github.com/LetsOpen/guidelines/wiki/1.0-Introduction-Guides)
