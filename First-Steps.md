@@ -1,0 +1,7 @@
+Welcome to the Andela Community! :smile:
+
+This page will help you get started as a new member.
+
+### First Steps:
+- Join the [[Andela Open Source slack team|https://andelaosp.slack.com]]. That's where we do all our communication around projects. Go ahead and introduce yourself!
+- If you haven't yet, go check out the [[Community Roles]] page to learn about how the community is structured and what your future with us could look like.
