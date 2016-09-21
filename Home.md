@@ -15,6 +15,10 @@ ACSPs are projects that allow community members to create and contribute to open
 </p>
 ### Guidelines
 
+#### Getting Started
+[[Community Roles]]
+[[First Steps]]
+
 #### Leading an ACSP
 While not all open source projects have project managers, we've found that performing at the duties of a PM dramatically increases your chances of success. At Andela, those responsibilities are performed initially by the team lead, and later spread among the other team members.
 - Definition
