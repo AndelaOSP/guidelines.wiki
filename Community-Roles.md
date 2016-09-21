@@ -13,7 +13,7 @@ The roles are the following:
 - [The Coaches](#The-Coaches)
 - [The Counselors](#The-Counselors)
 
-#### The Curious
+####The Curious
  - This is the circle of people who are curious about the Andela Community. You are a member of this circle because you are reading this page.
  - Powers
    - Access to all of the information and communication channels that we make public.
