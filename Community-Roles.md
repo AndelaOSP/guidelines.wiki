@@ -7,13 +7,13 @@ We like to think of the Andela Open Source Community as a set of concentric circ
 Each circle supports the circle directly supports the circle outside of it and has access to the circle directly inside of it. This way, all community members have the resources to move inward or outward, depending on their individual goals.
 
 The roles are the following:
-- [The Curious](#The-Curious)
-- [The Crew](#The-Crew)
-- [The Captains](#The-Captains)
-- [The Coaches](#The-Coaches)
-- [The Counselors](#The-Counselors)
+- [The Curious](#the-curious)
+- [The Crew](#the-crew)
+- [The Captains](#the-captains)
+- [The Coaches](#the-coaches)
+- [The Counselors](#the-counselors)
 
-####The Curious
+#### The Curious
  - This is the circle of people who are curious about the Andela Community. You are a member of this circle because you are reading this page.
  - Powers
    - Access to all of the information and communication channels that we make public.
