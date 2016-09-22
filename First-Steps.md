@@ -7,4 +7,4 @@ This page will help you get started as a new member. If you're having any troubl
 - If you haven't yet, go check out the [[Community Roles]] page to learn about how the community is structured and what your future with us could look like.
 - Look through our [[Project Proposals]] and ask questions, make suggestions, or volunteer to become a crewmember by commenting on the issue.
 - Begin learning about and [[contributing to open source projects| ways-of-contributing]].
-- Contact an [[Andela Mentor]] to get advice, or just to introduce yourself.
+- Contact an [[Andela Mentor | andela-mentors]] to get advice, or just to introduce yourself.
