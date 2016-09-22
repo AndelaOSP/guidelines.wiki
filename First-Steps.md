@@ -8,3 +8,4 @@ This page will help you get started as a new member. If you're having any troubl
 - Look through our [[Project Proposals]] and ask questions, make suggestions, or volunteer to become a crewmember by commenting on the issue.
 - Begin learning about and [[contributing to open source projects]]
 - Contact an [[Andela Mentor]] to get advice, or just to introduce yourself.
+- Read up on [[how to contribute to Open Source | ways-of-contributing]] to learn about ways that you can help projects move forward and to understand why _you_ are uniquely positioned to do so. 
