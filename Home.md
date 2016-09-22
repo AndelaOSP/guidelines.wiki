@@ -15,7 +15,7 @@ ACSPs are projects that allow community members to create and contribute to open
 </p>
 
 ### Getting Started
-- [[Is this for me?|Needed-Skills]]
+We know you'll find this community as rewarding as we have, and we care about If you're having any trouble following this wiki or are caught by any blockers, send an email to roberto.goizueta@andela.com directly and he'll help fix the issue for you and future community members.
 - [[First Steps]]
 - [[Community Roles]]
 
