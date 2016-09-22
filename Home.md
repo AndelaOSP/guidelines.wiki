@@ -22,7 +22,7 @@ ACSPs are projects that allow community members to create and contribute to open
 ### ACSPs
 Our best practices that have helped us build successful projects.
 - [[Leading an ACSP]]
-- [[Joining an ACSP]]
+- [[Joining an ACSP|Joining-a-team]]
 
 ### Contributing to Open Source Projects
 If you're excited about open source, but you don't think ACSPs are for you, here are some general tips for contributing to existing open source projects.
