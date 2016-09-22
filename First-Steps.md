@@ -1,3 +1,5 @@
+>*"The key to realizing a dream is to focus not on success but on significance--and then even the small steps and little victories along your path will take on greater meaning."* -Oprah Winfrey
+
 Welcome to the Andela Community! :smile:
 
 This page will help you get started as a new member. We care about all members of our community and know exactly how difficult it is to get started. So if you're having trouble with any steps in this wiki, or you don't know how to proceed, send an email directly to roberto.goizueta@andela.com and he'll help you out.
