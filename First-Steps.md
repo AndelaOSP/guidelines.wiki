@@ -1,6 +1,6 @@
 Welcome to the Andela Community! :smile:
 
-This page will help you get started as a new member.
+This page will help you get started as a new member. You're the lifeforce of this community, so we want to make this process as easy as possible. If you're having any trouble following this wiki or are caught by any blockers, send an email to roberto.goizueta@andela.com directly and he'll help fix the issue for you and future community members.
 
 ### First Steps:
 - Join the [[Andela Open Source slack team|https://andelaosp.slack.com]]. That's where we do all our communication around projects. Go ahead and introduce yourself!
