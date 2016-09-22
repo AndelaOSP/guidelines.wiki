@@ -13,41 +13,24 @@ ACSPs are projects that allow community members to create and contribute to open
 <p align="center">
   <img align="center" src="https://cloud.githubusercontent.com/assets/2426597/18522700/1cb838de-7a7f-11e6-8196-aef221c4353e.png" />
 </p>
-### Guidelines
 
-#### Getting Started
-- [[Community Roles]]
+### Getting Started
+- [[Is this for me?|Needed-Skills]]
 - [[First Steps]]
+- [[Community Roles]]
 
-#### Leading an ACSP
-While not all open source projects have project managers, we've found that performing at the duties of a PM dramatically increases your chances of success. At Andela, those responsibilities are performed initially by the team lead, and later spread among the other team members.
-- Definition
-    - [[Creating a project|]]
-    - [[Attracting a team|]]
-    - [[Proposing a project|https://github.com/LetsOpen/project-proposals]]
-- Planning
-    - [[Setting expectations|]]
-    - [[Setting and aligning goals|]]
-- Organizing
-    - [[Workflows|]]
-    - [[Tools|]]
-    - [[Logistics|]]
-- Driving Engagement
-    - [[Sharing team ownership|]]
-    - [[Motivating team members|]]
-- Community Management
-    - [[Promoting your project|]]
+### ACSPs
+Our best practices that have helped us build successful projects.
+- [[Leading an ACSP]]
+- [[Joining an ACSP]]
 
-#### Joining an ACSP
-ACSPs were designed with contributors in mind. No matter your skills or experience, there is a team that would *love* to have you join.
-- [[Joining a team|]]
-
-#### Contributing to Open Source Projects
-If you're excited about open source, but you don't think ACSPs are for you. Here are some general tips for contributing to existing open source projects.
+### Contributing to Open Source Projects
+If you're excited about open source, but you don't think ACSPs are for you, here are some general tips for contributing to existing open source projects.
 - [[Ways of contributing]]
 - [[Finding a project to contribute to|Finding-a-project]]
 
-#### General development and project management
+### General development and project management
+Information that we find useful as technologists.
 - [Intro to Git and Github](https://github.com/LetsOpen/guidelines/wiki/1.0-Introduction-Guides)
 - [Project management tips and guidelines](https://github.com/LetsOpen/guidelines/wiki/2.0-Project-Management)
 - [[Git work-flow|]]
