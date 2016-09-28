@@ -12,6 +12,6 @@ But, just in case you are like most people who don't dispel fear by yelling it a
 - [[Short Videos Explaining the Basics|https://egghead.io/courses/how-to-contribute-to-an-open-source-project-on-github]]
 - Read the Contributing Guidelines on the README for any project you’re planning to work on.
 - Join any Slack/IRC/Forum/GoogleGroup/listserv associated with that project. You can usually find them somewhere on the README.
-- Introduce yourself and ask questions from the other contributors. Most are looking for your help and are happy to help onboard new members.
+- Introduce yourself and ask questions from the other contributors. Most people are looking for your help and are happy to help onboard new members.
 - Find issues to take on. The Contributing Guidelines will have more details about how to find and report issues/bugs. A good place to start is by searching through issue labels for beginners. They usually include labels like first-timers-only and help wanted.
 - Over-communicate with the community members constantly!
