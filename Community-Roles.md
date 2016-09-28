@@ -4,7 +4,7 @@ We like to think of the Andela Open Source Community as a set of concentric circ
 
 [[INSERT GRAPHIC]]
 
-Each circle supports the circle directly supports the circle outside of it and has access to the circle directly inside of it. This way, all community members have the resources to move inward or outward, depending on their individual goals.
+Each circle supports the circle directly outside of it and has access to the circle directly inside of it. This way, all community members have the resources to move inward or outward, depending on their individual goals.
 
 The roles are the following:
 - [The Curious](#the-curious)
