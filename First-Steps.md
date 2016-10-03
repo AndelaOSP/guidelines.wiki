@@ -10,3 +10,4 @@ This page will help you get started as a new member. We care about all members o
 - Look through our [[Project Proposals | https://github.com/LetsOpen/project-proposals/issues]] and ask questions, make suggestions, or volunteer to become a crewmember by commenting on the issue. The project captain will then let you know how you can get started.
 - Begin learning about and [[contributing to open source projects| ways-of-contributing]].
 - Contact an [[Andela Mentor | Andela-mentors]] to get advice, or just to introduce yourself.
+- Edit this wiki wherever things were not crystal clear for you, so that others after you don't have to go through the same hurdles.
