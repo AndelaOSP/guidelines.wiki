@@ -2,7 +2,9 @@
 
 We like to think of the Andela Open Source Community as a set of concentric circles, where each circle contains community members who perform different roles.
 
-[[INSERT GRAPHIC]]
+<p align="center">
+  <img align="center" src="https://cloud.githubusercontent.com/assets/2426597/19393110/5eca7220-9201-11e6-969a-81ea1a14b6f3.png" />
+</p>
 
 Each circle supports the circle directly outside of it and has access to the circle directly inside of it. This way, all community members have the resources to move inward or outward, depending on their individual goals.
 
