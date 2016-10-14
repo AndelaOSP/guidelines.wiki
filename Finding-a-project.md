@@ -9,6 +9,7 @@ Compile a small list and then search Github for their repositories. If the proje
 Once you've found a project, check out [[Ways of contributing]] to learn how you can add value to the project.
 
 #### Additional Links for Finding Interesting Projects
+- [[Guide for choosing a project | https://medium.com/@kentcdodds/what-open-source-project-should-i-contribute-to-7d50ecfe1cb4#.r9la4a2om]]
 - [[List of projects that welcome newcomers|http://up-for-grabs.net/#/]]	
 - [[More welcoming projects | https://github.com/MunGell/awesome-for-beginners]]
 - [[Github Issues marked for first-timers|https://github.com/search?utf8=%E2%9C%93&q=label%3Afirst-timers-only+is%3Aopen&type=Issues&ref=searchresults]]
