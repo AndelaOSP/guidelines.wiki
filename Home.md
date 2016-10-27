@@ -39,3 +39,5 @@ Information that we find useful as technologists.
     - [[Branch Naming|]]
     - [[Commit message formats|]]
 - [[Suggested tools and dev environment setup]]
+
+[![Analytics](https://ga-beacon.appspot.com/UA-54977360-9/home)](https://github.com/igrigorik/ga-beacon)
