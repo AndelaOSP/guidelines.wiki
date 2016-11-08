@@ -14,4 +14,5 @@ But, just in case you are like most people who don't dispel fear by yelling it a
 - Join any Slack/IRC/Forum/GoogleGroup/listserv associated with that project. You can usually find them somewhere on the README.
 - Introduce yourself and ask questions from the other contributors. Most people are looking for your help and are happy to help onboard new members.
 - Find issues to take on. The Contributing Guidelines will have more details about how to find and report issues/bugs. A good place to start is by searching through issue labels for beginners. They usually include labels like first-timers-only and help wanted.
+- Search through code base of a project for comments with keywords like "TODO", "FIXME", "CHANGE". You can use [[todo-show | https://atom.io/packages/todo-show ]] on Atom or [[TodoReview | https://packagecontrol.io/packages/TodoReview ]].
 - Over-communicate with the community members constantly!
