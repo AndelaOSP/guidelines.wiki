@@ -10,6 +10,7 @@ Once you've found a project, check out [[Ways of contributing]] to learn how you
 
 #### Additional Links for Finding Interesting Projects
 - [[Tips for choosing a project | https://medium.com/@kentcdodds/what-open-source-project-should-i-contribute-to-7d50ecfe1cb4#.r9la4a2om]]
+- [[Tool to find welcoming projects | https://contribulator.24pullrequests.com/]]
 - [[List of projects that welcome newcomers|http://up-for-grabs.net/#/]]	
 - [[More welcoming projects | https://github.com/MunGell/awesome-for-beginners]]
 - [[Github Issues marked for first-timers|https://github.com/search?utf8=%E2%9C%93&q=label%3Afirst-timers-only+is%3Aopen&type=Issues&ref=searchresults]]
