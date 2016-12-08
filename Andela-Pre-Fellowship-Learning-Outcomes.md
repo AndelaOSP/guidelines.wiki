@@ -1,0 +1,1 @@
+Andela suggests some structured learning outcomes which when covered will help one be able to adapt to any modern world class web development firm. The outcomes are outlined below and you can fill them out on dochub by following this [link](https://drive.google.com/file/d/0B0EPblg6gLLLaGU2eXhsb1JRVjQ/view?usp=sharing). 
